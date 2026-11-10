@@ -2,16 +2,11 @@
 export framehopunwind_h, libframehopunwind, libframehopunwind_a
 
 JLLWrappers.@generate_wrapper_header("LibFramehopUnwind")
-JLLWrappers.@declare_file_product(framehopunwind_h)
 JLLWrappers.@declare_library_product(libframehopunwind, "libframehopunwind.so")
 JLLWrappers.@declare_file_product(libframehopunwind_a)
+JLLWrappers.@declare_file_product(framehopunwind_h)
 function __init__()
     JLLWrappers.@generate_init_header()
-    JLLWrappers.@init_file_product(
-        framehopunwind_h,
-        "include/framehopunwind.h",
-    )
-
     JLLWrappers.@init_library_product(
         libframehopunwind,
         "lib/libframehopunwind.so",
@@ -21,6 +16,11 @@ function __init__()
     JLLWrappers.@init_file_product(
         libframehopunwind_a,
         "lib/libframehopunwind.a",
+    )
+
+    JLLWrappers.@init_file_product(
+        framehopunwind_h,
+        "include/framehopunwind.h",
     )
 
     JLLWrappers.@generate_init_footer()

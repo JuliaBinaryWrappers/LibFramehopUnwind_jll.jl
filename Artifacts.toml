@@ -1,50 +1,50 @@
 [[LibFramehopUnwind]]
 arch = "aarch64"
-git-tree-sha1 = "1ba229fcefbe5f6bbdb4c369aaf5251aa75dad78"
+git-tree-sha1 = "1c5cda36acfa0602ac00eccf7200ed79c97ac675"
 os = "macos"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "263a8298b6ce68dd9d44d5531c0638001d4804817e8579107a29056810372553"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.aarch64-apple-darwin.tar.gz"
+    sha256 = "bed4f16cf9cb8fdbd57457548067caf232e590ece4cbf567d3947129db03b018"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.aarch64-apple-darwin.tar.gz"
 [[LibFramehopUnwind]]
 arch = "aarch64"
-git-tree-sha1 = "037b3c0f9c57e9187c09793fbd207ce1cd52ab25"
+git-tree-sha1 = "9dfae057058b9e754f7c0ad229ff30c0e0492518"
 libc = "glibc"
 os = "linux"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "d55affb91602722192ce500d1350879db61968e6e6ff54cb92988f149dcd8a7d"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.aarch64-linux-gnu.tar.gz"
+    sha256 = "b1f7281cc12e41d2413925388ef1af6cba83cd6bed011820f588d0e6a91f84f5"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.aarch64-linux-gnu.tar.gz"
 [[LibFramehopUnwind]]
 arch = "x86_64"
-git-tree-sha1 = "3e02585dcd1d4c2370a7edc2e636808ce155c5f3"
+git-tree-sha1 = "9939c95dfecfff11ba0e5a336a8e8e4fed7265da"
 os = "macos"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "2a98f6c5046c3d1d405e5fe61fc5bfd3ef5a39e7f8507f3ba0f0427d1bcd36bd"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.x86_64-apple-darwin.tar.gz"
+    sha256 = "c7c0163bb20e5235c6a708aa21cd5634a455c6943b13bb06f8a73f048023426c"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.x86_64-apple-darwin.tar.gz"
 [[LibFramehopUnwind]]
 arch = "x86_64"
-git-tree-sha1 = "3f830be58d56360552360a527209f6a9035f1edd"
+git-tree-sha1 = "bb75067b4f6bf537b6a0089b6a11deff96d864ad"
 libc = "glibc"
 os = "linux"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "08c1aceb8b530fa9a68e4ed53e691e2b6241c7550035e5da6aa3b1c3f6d1f9b9"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.x86_64-linux-gnu.tar.gz"
+    sha256 = "f283f00f3f090b62eb02a5eb5c363162545cc67775172e06360066a55d3eecd2"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.x86_64-linux-gnu.tar.gz"
 [[LibFramehopUnwind]]
 arch = "x86_64"
-git-tree-sha1 = "196024956053ea06b79e0869612d77b7b7923b99"
+git-tree-sha1 = "be50fe0c1898addb4deeebd0017e343b27d60c51"
 os = "freebsd"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "5f7482dd757170dddd4632152dd7c30cd071f6f97123649bc28e5410d0858fd9"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "f362608783ac4ecfd0fa6e43ca3b4b3ed85111f19c158d8209e211be75783817"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.x86_64-unknown-freebsd.tar.gz"
 [[LibFramehopUnwind]]
 arch = "x86_64"
-git-tree-sha1 = "e5d76f129cfc2e3fa1c4666221090a23089b9a25"
+git-tree-sha1 = "7911504506e2b02bc3339a8086826f91b9010502"
 os = "windows"
 
     [[LibFramehopUnwind.download]]
-    sha256 = "b70bcfd8d6eb0a4ba0afa17a5120c761b8229a85756ee3fd43f4208511f8b468"
-    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.4+0/LibFramehopUnwind.v0.1.4.x86_64-w64-mingw32.tar.gz"
+    sha256 = "b31534d707943ac52fb4d7ac78032f95c4e81d70cd8cfa44a92b042acc26e0de"
+    url = "https://github.com/JuliaBinaryWrappers/LibFramehopUnwind_jll.jl/releases/download/LibFramehopUnwind-v0.1.5+0/LibFramehopUnwind.v0.1.5.x86_64-w64-mingw32.tar.gz"
